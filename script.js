@@ -18,6 +18,60 @@ const produtos = [
     categoria: "Colar",
     imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
   }
+ {
+    nome: "Bolsa Natural",
+    preco: "R$ 89,90",
+    categoria: "Bolsa",
+    imagem: "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600"
+  },
+  {
+    nome: "Bolsa Elegance",
+    preco: "R$ 99,90",
+    categoria: "Bolsa",
+    imagem: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    nome: "Colar Dourado",
+    preco: "R$ 49,90",
+    categoria: "Colar",
+    imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
+  }
+ {
+    nome: "Bolsa Natural",
+    preco: "R$ 89,90",
+    categoria: "Bolsa",
+    imagem: "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600"
+  },
+  {
+    nome: "Bolsa Elegance",
+    preco: "R$ 99,90",
+    categoria: "Bolsa",
+    imagem: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    nome: "Colar Dourado",
+    preco: "R$ 49,90",
+    categoria: "Colar",
+    imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
+  }
+ {
+    nome: "Bolsa Natural",
+    preco: "R$ 89,90",
+    categoria: "Bolsa",
+    imagem: "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600"
+  },
+  {
+    nome: "Bolsa Elegance",
+    preco: "R$ 99,90",
+    categoria: "Bolsa",
+    imagem: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    nome: "Colar Dourado",
+    preco: "R$ 49,90",
+    categoria: "Colar",
+    imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
+  }
 ];
 
 const lista = document.getElementById("listaProdutos");
