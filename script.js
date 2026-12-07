@@ -1,4 +1,5 @@
 
+
 const produtos = [
   {
     nome: "Bolsa Natural",
@@ -17,8 +18,8 @@ const produtos = [
     preco: "R$ 49,90",
     categoria: "Colar",
     imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
-  }
- {
+  },
+  {
     nome: "Bolsa Natural",
     preco: "R$ 89,90",
     categoria: "Bolsa",
@@ -35,8 +36,8 @@ const produtos = [
     preco: "R$ 49,90",
     categoria: "Colar",
     imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
-  }
- {
+  },
+  {
     nome: "Bolsa Natural",
     preco: "R$ 89,90",
     categoria: "Bolsa",
@@ -53,8 +54,8 @@ const produtos = [
     preco: "R$ 49,90",
     categoria: "Colar",
     imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
-  }
- {
+  },
+  {
     nome: "Bolsa Natural",
     preco: "R$ 89,90",
     categoria: "Bolsa",
@@ -99,3 +100,4 @@ function comprar(nome) {
     "_blank"
   );
 }
+
