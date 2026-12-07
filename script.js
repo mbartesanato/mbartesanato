@@ -38,7 +38,7 @@ produtos.forEach(produto => {
 });
 
 function comprar(nome) {
-  const telefone = "5541999999999";
+  const telefone = "5541992087479";
   const mensagem = `Olá! Tenho interesse no produto ${nome}.`;
   window.open(
     `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
