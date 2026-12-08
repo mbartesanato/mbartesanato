@@ -5,7 +5,7 @@ const produtos = [
     preco: "R$ 00,00",
     categoria: "Bolsas",
     imagens: [
-      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600",
+      "frente bolsa bege media chao.jpg",
       "imagens/bolsa-natural-2.jpg",
       "imagens/bolsa-natural-3.jpg"
     ]
