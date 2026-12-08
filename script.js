@@ -1,134 +1,106 @@
 
 const produtos = [
   {
-    nome: "Bolsa Natural",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
+    nome: "Bolsa bege média",
+    preco: "Consulte o valor",
+    categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa bege media chao.jpg",
-      "imagens/bolsa-natural-2.jpg",
-      "imagens/bolsa-natural-3.jpg"
+      "atars bolsa bege media chao.jpg"
     ]
   },
   {
-    nome: "Bolsa Elegance",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
+    nome: "Bolsa bege pequena",
+    preco: "Consulte o valor",
+    categoria: "Bolsa artesanal",
     imagens: [
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
-      "imagens/bolsa-elegance-2.jpg",
-      "imagens/bolsa-elegance-3.jpg"
+      "frente bolsa bege pequena.jpg",
+      "atras bolsa bege pequena.jpg"
     ]
   },
   {
-    nome: "Colar Dourado",
-    preco: "R$ 00,00",
-    categoria: "Colares",
+    nome: "Bolsa cinza grande",
+    preco: "Consulte o valor",
+    categoria: "Bolsa artesanal",
     imagens: [
-      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600",
-      "imagens/colar-dourado-2.jpg",
-      "imagens/colar-dourado-3.jpg"
+      "frente bolsa cinza grande.jpg",
+      "atras bolsa cinza grande chao.jpg"
     ]
   },
   {
-    nome: "Bolsa Preta",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
+    nome: "Bolsa cinza pequena",
+    preco: "Consulte o valor",
+    categoria: "Bolsa artesanal",
     imagens: [
-      "imagens/bolsa-preta-1.jpg",
-      "imagens/bolsa-preta-2.jpg",
-      "imagens/bolsa-preta-3.jpg"
+      "frente bolsa cinza chao.jpg",
+      "atras bolsa cinza pequena chao.jpg"
     ]
   },
   {
-    nome: "Bolsa Bege",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
+    nome: "Bolsa preta grande",
+    preco: "Consulte o valor",
+    categoria: "Bolsa artesanal",
     imagens: [
-      "imagens/bolsa-bege-1.jpg",
-      "imagens/bolsa-bege-2.jpg",
-      "imagens/bolsa-bege-3.jpg"
+      "frente bolsa preta grande chao.jpg",
+      "atras bolsa grande preta chao.jpg"
     ]
   },
   {
-    nome: "Colar Artesanal",
-    preco: "R$ 00,00",
-    categoria: "Colares",
+    nome: "Bolsa preta pequena",
+    preco: "Consulte o valor",
+    categoria: "Bolsa artesanal",
     imagens: [
-      "imagens/colar-artesanal-1.jpg",
-      "imagens/colar-artesanal-2.jpg",
-      "imagens/colar-artesanal-3.jpg"
+      "frente bolsa preta pequena segurando.jpg",
+      "atras bolsa preta pequena.jpg"
     ]
   },
   {
-    nome: "Bolsa Charm",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
-    imagens: [
-      "imagens/bolsa-charm-1.jpg",
-      "imagens/bolsa-charm-2.jpg",
-      "imagens/bolsa-charm-3.jpg"
-    ]
+    nome: "Corrente azul com pedra grande",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente azul com pedra grande.jpg"]
   },
   {
-    nome: "Bolsa Premium",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
-    imagens: [
-      "imagens/bolsa-premium-1.jpg",
-      "imagens/bolsa-premium-2.jpg",
-      "imagens/bolsa-premium-3.jpg"
-    ]
+    nome: "Corrente azul com pedra",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente azul com pedra.jpg"]
   },
   {
-    nome: "Colar Elegance",
-    preco: "R$ 00,00",
-    categoria: "Colares",
-    imagens: [
-      "imagens/colar-elegance-1.jpg",
-      "imagens/colar-elegance-2.jpg",
-      "imagens/colar-elegance-3.jpg"
-    ]
+    nome: "Corrente bege",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente bege sem pulseira.jpg"]
   },
   {
-    nome: "Bolsa Clássica",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
-    imagens: [
-      "imagens/bolsa-classica-1.jpg",
-      "imagens/bolsa-classica-2.jpg",
-      "imagens/bolsa-classica-3.jpg"
-    ]
+    nome: "Corrente com pulseira de pano",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente com pulceira de pano.jpg"]
   },
   {
-    nome: "Bolsa Delicata",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
-    imagens: [
-      "imagens/bolsa-delicata-1.jpg",
-      "imagens/bolsa-delicata-2.jpg",
-      "imagens/bolsa-delicata-3.jpg"
-    ]
+    nome: "Corrente com pulseira de pedra",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente com pulseira de pedra.jpg"]
   },
   {
-    nome: "Colar Dourado Artesanal",
-    preco: "R$ 00,00",
-    categoria: "Colares",
-    imagens: [
-      "imagens/colar-dourado-artesanal-1.jpg",
-      "imagens/colar-dourado-artesanal-2.jpg",
-      "imagens/colar-dourado-artesanal-3.jpg"
-    ]
+    nome: "Corrente Luzi",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente luzi.jpg"]
   },
   {
-    nome: "Bolsa Exclusiva",
-    preco: "R$ 00,00",
-    categoria: "Bolsas",
-    imagens: [
-      "imagens/bolsa-exclusiva-1.jpg",
-      "imagens/bolsa-exclusiva-2.jpg",
-      "imagens/bolsa-exclusiva-3.jpg"
-    ]
+    nome: "Corrente marrom com pedra",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente marrom com pedra.jpg"]
+  },
+  {
+    nome: "Corrente especial",
+    preco: "Consulte o valor",
+    categoria: "Colar artesanal",
+    imagens: ["corrente que a mae inventou.jpg"]
   }
 ];
 
@@ -146,21 +118,27 @@ produtos.forEach((produto, index) => {
           id="foto-produto-${index}"
         >
 
-        <button
-          class="seta seta-esquerda"
-          onclick="mudarFoto(${index}, -1)"
-          aria-label="Foto anterior"
-        >❮</button>
+        ${
+          produto.imagens.length > 1
+            ? `
+              <button
+                class="seta seta-esquerda"
+                onclick="mudarFoto(${index}, -1)"
+                aria-label="Foto anterior"
+              >❮</button>
 
-        <button
-          class="seta seta-direita"
-          onclick="mudarFoto(${index}, 1)"
-          aria-label="Próxima foto"
-        >❯</button>
+              <button
+                class="seta seta-direita"
+                onclick="mudarFoto(${index}, 1)"
+                aria-label="Próxima foto"
+              >❯</button>
 
-        <span class="contador" id="contador-${index}">
-          1/${produto.imagens.length}
-        </span>
+              <span class="contador" id="contador-${index}">
+                1/2
+              </span>
+            `
+            : ""
+        }
       </div>
 
       <h3>${produto.nome}</h3>
@@ -174,12 +152,22 @@ produtos.forEach((produto, index) => {
   `;
 });
 
+// Troca de foto pelas setinhas
 function mudarFoto(index, direcao) {
   const produto = produtos[index];
+
+  if (produto.imagens.length <= 1) return;
 
   produto.fotoAtual =
     (produto.fotoAtual + direcao + produto.imagens.length)
     % produto.imagens.length;
+
+  atualizarFoto(index);
+}
+
+// Atualiza a imagem e o contador
+function atualizarFoto(index) {
+  const produto = produtos[index];
 
   document.getElementById(`foto-produto-${index}`).src =
     produto.imagens[produto.fotoAtual];
@@ -188,13 +176,32 @@ function mudarFoto(index, direcao) {
     `${produto.fotoAtual + 1}/${produto.imagens.length}`;
 }
 
+// Permite arrastar a foto para os lados
+document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
+  let inicioX = 0;
+
+  imagem.addEventListener("pointerdown", (evento) => {
+    inicioX = evento.clientX;
+  });
+
+  imagem.addEventListener("pointerup", (evento) => {
+    const diferenca = evento.clientX - inicioX;
+
+    if (Math.abs(diferenca) > 40) {
+      mudarFoto(index, diferenca < 0 ? 1 : -1);
+    }
+  });
+});
+
+// Botão de contato pelo WhatsApp
 function comprar(nome) {
   const telefone = "5541992087479";
-  const mensagem = `Olá! Tenho interesse no produto ${nome}. Gostaria de mais informações.`;
+
+  const mensagem =
+    `Olá! Tenho interesse no produto ${nome}. Gostaria de mais informações.`;
 
   window.open(
     `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
     "_blank"
   );
 }
-
