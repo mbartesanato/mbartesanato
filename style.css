@@ -269,3 +269,14 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.carrossel img {
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.carrossel img:active {
+  cursor: grabbing;
+}
