@@ -1,7 +1,7 @@
 
 const produtos = [
   {
-    nome: "Bolsa bege média",
+    nome: "",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -10,7 +10,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Bolsa bege pequena",
+    nome: "",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -19,7 +19,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Bolsa cinza grande",
+    nome: "",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -28,7 +28,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Bolsa cinza pequena",
+    nome: "",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -37,7 +37,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Bolsa preta grande",
+    nome: "",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -46,11 +46,11 @@ const produtos = [
     ]
   },
   {
-    nome: "Bolsa preta pequena",
+    nome: "",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
-      "frente bolsa preta pequena segurando.jpg",
+      "frente bolsa preta chao.jpg",
       "atras bolsa preta pequena.jpg"
     ]
   },
@@ -114,7 +114,7 @@ produtos.forEach((produto, index) => {
       <div class="carrossel">
         <img
           src="${produto.imagens[0]}"
-          alt="${produto.nome}"
+          alt="${produto.nome || produto.categoria}"
           id="foto-produto-${index}"
         >
 
@@ -141,11 +141,12 @@ produtos.forEach((produto, index) => {
         }
       </div>
 
-      <h3>${produto.nome}</h3>
+      ${produto.nome ? `<h3>${produto.nome}</h3>` : ""}
+
       <p>${produto.categoria}</p>
       <strong>${produto.preco}</strong>
 
-      <button class="botao" onclick="comprar('${produto.nome}')">
+      <button class="botao" onclick="comprar(${index})">
         Tenho interesse
       </button>
     </div>
@@ -194,14 +195,17 @@ document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
 });
 
 // Botão de contato pelo WhatsApp
-function comprar(nome) {
+function comprar(index) {
   const telefone = "5541992087479";
+  const produto = produtos[index];
 
-  const mensagem =
-    `Olá! Tenho interesse no produto ${nome}. Gostaria de mais informações.`;
+  const mensagem = produto.nome
+    ? `Olá! Tenho interesse no produto ${produto.nome}. Gostaria de mais informações.`
+    : `Olá! Tenho interesse nesta peça do catálogo (${produto.categoria}). Gostaria de mais informações.`;
 
   window.open(
     `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
     "_blank"
   );
 }
+
