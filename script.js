@@ -110,7 +110,7 @@ produtos.forEach((produto, index) => {
   produto.fotoAtual = 0;
 
   lista.innerHTML += `
-    <div class="produto">
+    <div class="produto ${produto.categoria === "Colar artesanal" ? "produto-colar" : "produto-bolsa"}">
       <div class="carrossel">
         <img
           src="${produto.imagens[0]}"
