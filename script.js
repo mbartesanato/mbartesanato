@@ -51,7 +51,7 @@ const produtos = [
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa preta chao.jpg",
-      "atras bolsa preta pequena.jpg"
+      "atras bolsa preta pequena chao.jpg"
     ]
   },
   {
