@@ -6,7 +6,7 @@ const produtos = [
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa media bege chao.jpg",
-      "atras bolsa bege pequena.jpg"
+      "atras bolsa bege pequena chao.jpg "
     ]
   },
   {
@@ -14,8 +14,8 @@ const produtos = [
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
-      "frente bolsa bege pequena.jpg",
-      "atras bolsa bege pequena.jpg"
+      "frente bolsa bege media chao.jpg",
+      "atras bolsa bege mediap chao.jpg"
     ]
   },
   {
@@ -32,7 +32,7 @@ const produtos = [
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
-      "frente bolsa cinza chao.jpg",
+      "frente bolsa cinza pequena chao.jpg",
       "atras bolsa cinza pequena chao.jpg"
     ]
   },
