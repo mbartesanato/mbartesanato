@@ -280,3 +280,7 @@ footer {
 .carrossel img:active {
   cursor: grabbing;
 }
+.produto-colar .carrossel img {
+  height: 220px;
+  object-fit: contain;
+}
