@@ -5,7 +5,7 @@ const produtos = [
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
-      "frente bolsa bege media chao.jpg",
+      "frente bolsa media bege chao.jpg",
       "atars bolsa bege media chao.jpg"
     ]
   },
@@ -23,7 +23,7 @@ const produtos = [
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
-      "frente bolsa cinza grande.jpg",
+      "frente bolsa cinza chao.jpg",
       "atras bolsa cinza grande chao.jpg"
     ]
   },
