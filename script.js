@@ -204,9 +204,3 @@ function comprar(index) {
     : `Olá! Tenho interesse nesta peça do catálogo (${produto.categoria}). Gostaria de mais informações.`;
 
   window.open(
-    `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
-    "_blank"
-  );
-}
-
-
