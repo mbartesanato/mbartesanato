@@ -91,7 +91,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Colar Essencia",
+    nome: "Colar Essência",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -100,7 +100,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Colar Ambar",
+    nome: "Colar Âmbar",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
