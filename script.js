@@ -131,8 +131,11 @@ produtos.forEach((produto, index) => {
           src="${produto.imagens[0]}"
           alt="${produto.nome || produto.categoria}"
           id="foto-produto-${index}"
-          class="foto-produto"
-        >
+        class="foto-produto ${
+  produto.categoria === "Colar artesanal" && produto.fotoAtual === 0
+    ? "primeira-foto-colar"
+    : ""
+}"
 
         ${
           produto.imagens.length > 1
@@ -179,20 +182,20 @@ function mudarFoto(index, direcao) {
     (produto.fotoAtual + direcao + produto.imagens.length)
     % produto.imagens.length;
 
-  atualizarFoto(index);
-}
-
-// Atualiza a imagem e o contador
 function atualizarFoto(index) {
   const produto = produtos[index];
+  const imagem = document.getElementById(`foto-produto-${index}`);
 
-  document.getElementById(`foto-produto-${index}`).src =
-    produto.imagens[produto.fotoAtual];
+  imagem.src = produto.imagens[produto.fotoAtual];
+
+  imagem.classList.toggle(
+    "primeira-foto-colar",
+    produto.categoria === "Colar artesanal" && produto.fotoAtual === 0
+  );
 
   document.getElementById(`contador-${index}`).textContent =
     `${produto.fotoAtual + 1}/${produto.imagens.length}`;
 }
-
 // Permite arrastar as fotos para os lados
 document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
   let inicioX = 0;
