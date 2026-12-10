@@ -55,7 +55,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente azul com pedra grande",
+    nome: "Colar Oceano",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -64,7 +64,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente azul com pedra",
+    nome: "Colar Safira",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -73,7 +73,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente com pulseira de pano",
+    nome: " Kit Colar + Pulseira Nude",
     preco: "R$ 70,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -82,7 +82,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente com pulseira de pedra",
+    nome: " Kit Colar + Pulseira Cristal",
     preco: "R$ 70,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -91,7 +91,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente Luzi",
+    nome: "Colar Essencia",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -100,7 +100,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente marrom com pedra",
+    nome: "Colar Ambar",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -109,7 +109,7 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente especial",
+    nome: "Colar Trama",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
