@@ -2,7 +2,7 @@
 const produtos = [
   {
     nome: "",
-    preco: "Consulte o valor",
+    preco: "R$ 65,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa media bege chao.jpg",
