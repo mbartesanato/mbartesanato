@@ -215,21 +215,24 @@ body {
   -webkit-user-drag: none;
 }
 
-/* Fotos das correntes */
+
+/* FOTOS DOS COLARES */
 
 .produto-colar .carrossel img {
   height: 220px;
   object-fit: contain;
 }
 
-/* Ajuste somente da primeira foto dos colares */
 
-.produto-colar .primeira-foto-colar {
+/* AJUSTE EXCLUSIVO DA PRIMEIRA FOTO DOS COLARES */
+
+.produto-colar .carrossel img.primeira-foto-colar {
   width: 100%;
-  height: 220px;
+  height: 250px;
   object-fit: contain;
   object-position: center;
 }
+
 
 /* SETAS DO CARROSSEL */
 
@@ -318,6 +321,12 @@ body {
 
 .contato-conteudo {
   max-width: 650px;
+}
+
+.contato-conteudo span {
+  color: #a98757;
+  font-size: 12px;
+  letter-spacing: 4px;
 }
 
 .contato h2 {
@@ -494,6 +503,14 @@ body {
 
   .produto-colar .carrossel img {
     height: 250px;
+  }
+
+  /* PRIMEIRA FOTO DOS COLARES NO CELULAR */
+
+  .produto-colar .carrossel img.primeira-foto-colar {
+    height: 250px;
+    object-fit: contain;
+    object-position: center;
   }
 
   .contato {
