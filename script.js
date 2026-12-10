@@ -58,49 +58,73 @@ const produtos = [
     nome: "Corrente azul com pedra grande",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente azul com pedra grande.jpg"]
+    imagens: [
+      "corrente azul com pedra grande.jpg",
+      "colar azul com pedra grande 2.jpg"
+    ]
   },
   {
     nome: "Corrente azul com pedra",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente azul com pedra.jpg"]
+    imagens: [
+      "corrente azul com pedra.jpg",
+      "corrente azul com pedra furada.jpg"
+    ]
   },
   {
     nome: "Corrente bege",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente bege sem pulseira.jpg"]
+    imagens: [
+      "corrente bege sem pulseira.jpg",
+      "corrente bege com pulseira 2.jpg"
+    ]
   },
   {
     nome: "Corrente com pulseira de pano",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente com pulceira de pano.jpg"]
+    imagens: [
+      "corrente com pulceira de pano.jpg",
+      "corrente bege com pulseira 2.jpg"
+    ]
   },
   {
     nome: "Corrente com pulseira de pedra",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente com pulseira de pedra.jpg"]
+    imagens: [
+      "corrente com pulseira de pedra.jpg",
+      "corrente bege com pulseira pedra 2.jpg"
+    ]
   },
   {
     nome: "Corrente Luzi",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente luzi.jpg"]
+    imagens: [
+      "corrente luzi.jpg",
+      "corrente luzi 2.jpg"
+    ]
   },
   {
     nome: "Corrente marrom com pedra",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente marrom com pedra.jpg"]
+    imagens: [
+      "corrente marrom com pedra.jpg",
+      "corrente marrom com pedra 2.jpg"
+    ]
   },
   {
     nome: "Corrente especial",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
-    imagens: ["corrente que a mae inventou.jpg"]
+    imagens: [
+      "corrente que a mae inventou.jpg",
+      "corrente que mae inventou 2.jpg"
+    ]
   }
 ];
 
@@ -116,6 +140,7 @@ produtos.forEach((produto, index) => {
           src="${produto.imagens[0]}"
           alt="${produto.nome || produto.categoria}"
           id="foto-produto-${index}"
+          class="foto-produto"
         >
 
         ${
@@ -177,21 +202,54 @@ function atualizarFoto(index) {
     `${produto.fotoAtual + 1}/${produto.imagens.length}`;
 }
 
-// Permite arrastar a foto para os lados
+// Permite arrastar as fotos para os lados
 document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
   let inicioX = 0;
+  let arrastou = false;
 
   imagem.addEventListener("pointerdown", (evento) => {
     inicioX = evento.clientX;
+    arrastou = false;
   });
 
   imagem.addEventListener("pointerup", (evento) => {
     const diferenca = evento.clientX - inicioX;
 
     if (Math.abs(diferenca) > 40) {
+      arrastou = true;
       mudarFoto(index, diferenca < 0 ? 1 : -1);
     }
   });
+
+  imagem.addEventListener("click", () => {
+    if (arrastou) {
+      arrastou = false;
+      return;
+    }
+
+    abrirZoom(imagem.src);
+  });
+});
+
+// Abre a foto ampliada
+function abrirZoom(caminhoImagem) {
+  const zoom = document.getElementById("zoom");
+  const imagemZoom = document.getElementById("imagemZoom");
+
+  imagemZoom.src = caminhoImagem;
+  zoom.classList.add("ativo");
+}
+
+// Fecha o zoom
+function fecharZoom() {
+  document.getElementById("zoom").classList.remove("ativo");
+}
+
+// Fechar pelo teclado, usando ESC
+document.addEventListener("keydown", (evento) => {
+  if (evento.key === "Escape") {
+    fecharZoom();
+  }
 });
 
 // Botão de contato pelo WhatsApp
@@ -204,53 +262,7 @@ function comprar(index) {
     : `Olá! Tenho interesse nesta peça do catálogo (${produto.categoria}). Gostaria de mais informações.`;
 
   window.open(
-
-/* Criar janela de foto ampliada */
-const modal = document.createElement("div");
-
-modal.className = "modal-foto";
-
-modal.innerHTML = `
-  <button class="fechar-modal" aria-label="Fechar">&times;</button>
-  <img src="" alt="Foto ampliada">
-`;
-
-document.body.appendChild(modal);
-
-const imagemAmpliada = modal.querySelector("img");
-
-/* Ampliar foto ao clicar */
-document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
-
-  imagem.addEventListener("click", () => {
-
-    imagemAmpliada.src = produtos[index].imagens[
-      produtos[index].fotoAtual
-    ];
-
-    modal.style.display = "flex";
-
-  });
-
-});
-
-/* Fechar clicando fora da foto */
-modal.addEventListener("click", (evento) => {
-
-  if (
-    evento.target === modal ||
-    evento.target.classList.contains("fechar-modal")
-  ) {
-    modal.style.display = "none";
-  }
-
-});
-
-/* Fechar apertando ESC */
-document.addEventListener("keydown", (evento) => {
-
-  if (evento.key === "Escape") {
-    modal.style.display = "none";
-  }
-
-});
+    `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
+    "_blank"
+  );
+}
