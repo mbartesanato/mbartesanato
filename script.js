@@ -204,3 +204,53 @@ function comprar(index) {
     : `Olá! Tenho interesse nesta peça do catálogo (${produto.categoria}). Gostaria de mais informações.`;
 
   window.open(
+
+/* Criar janela de foto ampliada */
+const modal = document.createElement("div");
+
+modal.className = "modal-foto";
+
+modal.innerHTML = `
+  <button class="fechar-modal" aria-label="Fechar">&times;</button>
+  <img src="" alt="Foto ampliada">
+`;
+
+document.body.appendChild(modal);
+
+const imagemAmpliada = modal.querySelector("img");
+
+/* Ampliar foto ao clicar */
+document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
+
+  imagem.addEventListener("click", () => {
+
+    imagemAmpliada.src = produtos[index].imagens[
+      produtos[index].fotoAtual
+    ];
+
+    modal.style.display = "flex";
+
+  });
+
+});
+
+/* Fechar clicando fora da foto */
+modal.addEventListener("click", (evento) => {
+
+  if (
+    evento.target === modal ||
+    evento.target.classList.contains("fechar-modal")
+  ) {
+    modal.style.display = "none";
+  }
+
+});
+
+/* Fechar apertando ESC */
+document.addEventListener("keydown", (evento) => {
+
+  if (evento.key === "Escape") {
+    modal.style.display = "none";
+  }
+
+});
