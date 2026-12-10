@@ -130,7 +130,7 @@ produtos.forEach((produto, index) => {
       <div class="carrossel">
         <img
           src="${produto.imagens[0]}"
-          alt="${produto.nome || produto.categoria}"
+          alt="${produto.nome || "Peça artesanal"}"
           id="foto-produto-${index}"
           class="foto-produto ${
             produto.categoria === "Colar artesanal" && produto.fotoAtual === 0
@@ -164,7 +164,6 @@ produtos.forEach((produto, index) => {
 
       ${produto.nome ? `<h3>${produto.nome}</h3>` : ""}
 
-      <p>${produto.categoria}</p>
       <strong>${produto.preco}</strong>
 
       <button class="botao" onclick="comprar(${index})">
@@ -260,7 +259,7 @@ function comprar(index) {
 
   const mensagem = produto.nome
     ? `Olá! Tenho interesse no produto ${produto.nome}. Gostaria de mais informações.`
-    : `Olá! Tenho interesse nesta peça do catálogo (${produto.categoria}). Gostaria de mais informações.`;
+    : "Olá! Tenho interesse em uma peça do catálogo. Gostaria de mais informações.";
 
   window.open(
     `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
