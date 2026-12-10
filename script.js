@@ -11,7 +11,7 @@ const produtos = [
   },
   {
     nome: "",
-    preco: "Consulte o valor",
+    preco: "R$ 40,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa bege media chao.jpg",
@@ -29,7 +29,7 @@ const produtos = [
   },
   {
     nome: "bolsa nuvem",
-    preco: "Consulte o valor",
+    preco: "R$ 40,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa cinza pequena chao.jpg",
