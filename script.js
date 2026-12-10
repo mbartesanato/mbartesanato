@@ -73,15 +73,6 @@ const produtos = [
     ]
   },
   {
-    nome: "Corrente bege",
-    preco: "Consulte o valor",
-    categoria: "Colar artesanal",
-    imagens: [
-      "corrente bege sem pulseira.jpg",
-      "corrente bege com pulseira 2.jpg"
-    ]
-  },
-  {
     nome: "Corrente com pulseira de pano",
     preco: "Consulte o valor",
     categoria: "Colar artesanal",
