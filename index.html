@@ -1,109 +1,147 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>M.B. | ARTESANATOS </title>
-
-  <meta name="description" content="Bolsas de crochê e acessórios artesanais feitos à mão com carinho.">
+  <title>M.B. Crochê & Acessórios</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- BARRA SUPERIOR -->
-  <div class="topo">
-    Feito à mão, com carinho em cada detalhe ♡
-  </div>
-
   <!-- CABEÇALHO -->
-  <header>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
 
-    <a href="#inicio" class="logo">
-      M.B.
-      <small>CROCHÊ & ACESSÓRIOS</small>
-    </a>
+      <a href="#inicio" class="marca">
+        M.B. <span>Crochê & Acessórios</span>
+      </a>
 
-    <nav>
-      <a href="#inicio">Início</a>
-      <a href="#produtos">Produtos</a>
-      <a href="#contato">Contato</a>
-    </nav>
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+      </nav>
 
+    </div>
   </header>
 
-  <!-- APRESENTAÇÃO PRINCIPAL -->
-  <section class="hero" id="inicio">
 
-    <div>
+  <!-- BANNER PRINCIPAL -->
+  <section class="banner" id="inicio">
 
-      <p>PEÇAS ÚNICAS • FEITAS À MÃO</p>
+    <div class="banner-conteudo">
 
-      <h1>
-        Beleza, estilo e<br>
-        <i>feito à mão.</i>
-      </h1>
+      <img
+        src="logo mb.jpg"
+        alt="Logo M.B. Crochê & Acessórios"
+        class="logo-banner"
+      >
+
+      <h1>Feito à mão, com carinho em cada detalhe.</h1>
 
       <p>
-        Bolsas de crochê e colares artesanais
-        para acompanhar sua personalidade.
+        Peças artesanais feitas para trazer charme,
+        delicadeza e personalidade ao seu estilo.
       </p>
 
-      <a class="botao" href="#produtos">
-        Descubra a coleção →
+      <a href="#produtos" class="botao-principal">
+        Conheça nossos produtos
       </a>
 
     </div>
 
-   <img src="logomb clara.png" alt="Logo da marca" class="logo-banner">
-    
   </section>
 
+
   <!-- PRODUTOS -->
-  <section id="produtos">
+  <section class="secao-produtos" id="produtos">
 
-    <p class="subtitulo">
-      ESCOLHIDOS COM CARINHO
-    </p>
+    <div class="container">
 
-    <h2>Nossos produtos</h2>
+      <div class="titulo-secao">
+        <span>FEITO À MÃO</span>
+        <h2>Nossos produtos</h2>
+        <p>Encontre sua próxima peça favorita.</p>
+      </div>
 
-    <div class="produtos" id="listaProdutos">
-      <!-- Os produtos e carrosséis serão inseridos pelo script.js -->
+      <div class="produtos" id="listaProdutos">
+        <!-- Os produtos são carregados pelo script.js -->
+      </div>
+
     </div>
 
   </section>
 
+
   <!-- CONTATO -->
-  <section id="contato">
+  <section class="contato" id="contato">
 
-    <h2>Encontrou sua peça favorita?</h2>
+    <div class="container contato-conteudo">
 
-    <p>
-      Entre em contato e faça seu pedido!
-    </p>
+      <span>FALE CONOSCO</span>
 
-    <a
-      class="botao"
-      href="https://wa.me/5541992087479"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Pedir pelo WhatsApp
-    </a>
+      <h2>Gostou de alguma peça?</h2>
+
+      <p>
+        Entre em contato para consultar disponibilidade,
+        valores e fazer seu pedido.
+      </p>
+
+      <a
+        href="https://wa.me/5541992087479"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="botao-contato"
+      >
+        Fazer pedido pelo WhatsApp
+      </a>
+
+    </div>
 
   </section>
 
+
   <!-- RODAPÉ -->
-  <footer>
-    M.B. — CROCHÊ & ACESSÓRIOS ♡
+  <footer class="rodape">
+
+    <p>M.B. Artesanatos</p>
+
+    <span>Feito à mão com carinho.</span>
+
+    <small>© 2026 - Todos os direitos reservados.</small>
+
   </footer>
 
-  <!-- JAVASCRIPT -->
+
+  <!-- JANELA DE ZOOM DAS FOTOS -->
+  <div
+    id="zoom"
+    class="zoom"
+    onclick="if(event.target === this) fecharZoom()"
+  >
+
+    <button
+      id="fecharZoom"
+      class="fechar-zoom"
+      onclick="fecharZoom()"
+      aria-label="Fechar imagem ampliada"
+    >
+      &times;
+    </button>
+
+    <img
+      id="imagemZoom"
+      src=""
+      alt="Foto ampliada do produto"
+    >
+
+  </div>
+
+
   <script src="script.js"></script>
 
 </body>
