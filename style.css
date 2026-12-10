@@ -284,3 +284,41 @@ footer {
   height: 220px;
   object-fit: contain;
 }
+
+/* Cursor indicando que a foto pode ser ampliada */
+.carrossel img {
+  cursor: zoom-in;
+}
+
+/* Fundo escuro da foto ampliada */
+.modal-foto {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Imagem ampliada */
+.modal-foto img {
+  max-width: 95%;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 5px;
+  cursor: default;
+}
+
+/* Botão fechar */
+.fechar-modal {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  color: white;
+  font-size: 38px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
