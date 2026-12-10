@@ -1,8 +1,8 @@
 
 const produtos = [
   {
-    nome: "",
-    preco: "R$ 65,00",
+    nome: "Bolsa Areia",
+    preco: "R$ 50,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa media bege chao.jpg",
@@ -10,7 +10,7 @@ const produtos = [
     ]
   },
   {
-    nome: "",
+    nome: "Bolsa Canela",
     preco: "R$ 40,00",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -19,8 +19,8 @@ const produtos = [
     ]
   },
   {
-    nome: "",
-    preco: "Consulte o valor",
+    nome: "Bolsa Rubi",
+    preco: "R$ 55,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa cinza chao.jpg",
@@ -28,7 +28,7 @@ const produtos = [
     ]
   },
   {
-    nome: "bolsa nuvem",
+    nome: "bolsa Nuvem",
     preco: "R$ 40,00",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -37,8 +37,8 @@ const produtos = [
     ]
   },
   {
-    nome: "",
-    preco: "Consulte o valor",
+    nome: "Bolsa Vibranium",
+    preco: "R$ 55,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa preta grande chao.jpg",
@@ -46,8 +46,8 @@ const produtos = [
     ]
   },
   {
-    nome: "",
-    preco: "Consulte o valor",
+    nome: "Bolsa Eclipse",
+    preco: "R$ 50,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa preta chao.jpg",
@@ -56,7 +56,7 @@ const produtos = [
   },
   {
     nome: "Corrente azul com pedra grande",
-    preco: "Consulte o valor",
+    preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente azul com pedra grande.jpg",
@@ -65,7 +65,7 @@ const produtos = [
   },
   {
     nome: "Corrente azul com pedra",
-    preco: "Consulte o valor",
+    preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente azul com pedra.jpg",
@@ -74,7 +74,7 @@ const produtos = [
   },
   {
     nome: "Corrente com pulseira de pano",
-    preco: "Consulte o valor",
+    preco: "R$ 70,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente com pulceira de pano.jpg",
@@ -83,7 +83,7 @@ const produtos = [
   },
   {
     nome: "Corrente com pulseira de pedra",
-    preco: "Consulte o valor",
+    preco: "R$ 70,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente com pulseira de pedra.jpg",
@@ -92,7 +92,7 @@ const produtos = [
   },
   {
     nome: "Corrente Luzi",
-    preco: "Consulte o valor",
+    preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente luzi.jpg",
@@ -101,7 +101,7 @@ const produtos = [
   },
   {
     nome: "Corrente marrom com pedra",
-    preco: "Consulte o valor",
+    preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente marrom com pedra.jpg",
@@ -110,7 +110,7 @@ const produtos = [
   },
   {
     nome: "Corrente especial",
-    preco: "Consulte o valor",
+    preco: "R$ 60,00",
     categoria: "Colar artesanal",
     imagens: [
       "corrente que a mae inventou.jpg",
