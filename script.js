@@ -28,7 +28,7 @@ const produtos = [
     ]
   },
   {
-    nome: "",
+    nome: "bolsa nuvem",
     preco: "Consulte o valor",
     categoria: "Bolsa artesanal",
     imagens: [
