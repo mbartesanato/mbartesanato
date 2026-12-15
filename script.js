@@ -61,7 +61,7 @@ const produtos = [
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa clutch chao.jpg",
-      "atras bolsa clutch chao.jpg"
+      "atras bolsa clutch chao 2.jpg"
     ]
   },
 
