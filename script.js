@@ -56,12 +56,12 @@ const produtos = [
     ]
   },
   {
-    nome: "Bolsa Clutch Chão",
-    preco: "R$ 50,00",
+    nome: "Bolsa Clutch",
+    preco: "R$ 75,00",
     categoria: "Bolsa artesanal",
     imagens: [
-      "frente bolsa cluch chao.jpg",
-      "atras bolsa cluch chao.jpg"
+      "frente bolsa clutch chao.jpg",
+      "atras bolsa clutch chao.jpg"
     ]
   },
 
