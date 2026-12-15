@@ -1,5 +1,6 @@
 
 const produtos = [
+  // BOLSAS
   {
     nome: "Bolsa Areia",
     preco: "R$ 50,00",
@@ -28,7 +29,7 @@ const produtos = [
     ]
   },
   {
-    nome: "bolsa Nuvem",
+    nome: "Bolsa Nuvem",
     preco: "R$ 40,00",
     categoria: "Bolsa artesanal",
     imagens: [
@@ -55,15 +56,17 @@ const produtos = [
     ]
   },
   {
-      {
-    nome: "Bolsa Clutch",
-    preco: "R$ 75,00",
+    nome: "Bolsa Clutch Chão",
+    preco: "R$ 50,00",
     categoria: "Bolsa artesanal",
     imagens: [
       "frente bolsa cluch chao.jpg",
       "atras bolsa cluch chao.jpg"
     ]
   },
+
+  // COLARES
+  {
     nome: "Colar Oceano",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
@@ -82,7 +85,7 @@ const produtos = [
     ]
   },
   {
-    nome: " Kit Colar + Pulseira Nude",
+    nome: "Kit Colar + Pulseira Nude",
     preco: "R$ 70,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -91,7 +94,7 @@ const produtos = [
     ]
   },
   {
-    nome: " Kit Colar + Pulseira Cristal",
+    nome: "Kit Colar + Pulseira Cristal",
     preco: "R$ 70,00",
     categoria: "Colar artesanal",
     imagens: [
@@ -130,19 +133,54 @@ const produtos = [
 
 const lista = document.getElementById("listaProdutos");
 
-// Criação dos produtos
+// Categorias e ordem de exibição
+const categorias = [
+  {
+    nome: "Colares",
+    tipo: "Colar artesanal"
+  },
+  {
+    nome: "Bolsas",
+    tipo: "Bolsa artesanal"
+  }
+];
+
+// Cria os espaços das categorias
+lista.innerHTML = "";
+
+categorias.forEach((categoria) => {
+  lista.innerHTML += `
+    <section class="secao-categoria">
+      <h2 class="titulo-categoria">${categoria.nome}</h2>
+      <div class="grade-produtos" id="${categoria.tipo === "Colar artesanal" ? "lista-colares" : "lista-bolsas"}"></div>
+    </section>
+  `;
+});
+
+// Criação dos produtos dentro das categorias
 produtos.forEach((produto, index) => {
   produto.fotoAtual = 0;
 
-  lista.innerHTML += `
-    <div class="produto ${produto.categoria === "Colar artesanal" ? "produto-colar" : "produto-bolsa"}">
+  const destino = document.getElementById(
+    produto.categoria === "Colar artesanal"
+      ? "lista-colares"
+      : "lista-bolsas"
+  );
+
+  destino.innerHTML += `
+    <div class="produto ${
+      produto.categoria === "Colar artesanal"
+        ? "produto-colar"
+        : "produto-bolsa"
+    }">
+
       <div class="carrossel">
         <img
           src="${produto.imagens[0]}"
-          alt="${produto.nome || "Peça artesanal"}"
+          alt="${produto.nome}"
           id="foto-produto-${index}"
           class="foto-produto ${
-            produto.categoria === "Colar artesanal" && produto.fotoAtual === 0
+            produto.categoria === "Colar artesanal"
               ? "primeira-foto-colar"
               : ""
           }"
@@ -164,20 +202,21 @@ produtos.forEach((produto, index) => {
               >❯</button>
 
               <span class="contador" id="contador-${index}">
-                1/2
+                1/${produto.imagens.length}
               </span>
             `
             : ""
         }
       </div>
 
-      ${produto.nome ? `<h3>${produto.nome}</h3>` : ""}
+      <h3>${produto.nome}</h3>
 
       <strong>${produto.preco}</strong>
 
       <button class="botao" onclick="comprar(${index})">
         Tenho interesse
       </button>
+
     </div>
   `;
 });
@@ -195,24 +234,38 @@ function mudarFoto(index, direcao) {
   atualizarFoto(index);
 }
 
-// Atualiza a imagem e o contador
+// Atualiza imagem e contador
 function atualizarFoto(index) {
   const produto = produtos[index];
-  const imagem = document.getElementById(`foto-produto-${index}`);
+
+  const imagem = document.getElementById(
+    `foto-produto-${index}`
+  );
 
   imagem.src = produto.imagens[produto.fotoAtual];
 
   imagem.classList.toggle(
     "primeira-foto-colar",
-    produto.categoria === "Colar artesanal" && produto.fotoAtual === 0
+    produto.categoria === "Colar artesanal" &&
+    produto.fotoAtual === 0
   );
 
-  document.getElementById(`contador-${index}`).textContent =
-    `${produto.fotoAtual + 1}/${produto.imagens.length}`;
+  const contador = document.getElementById(
+    `contador-${index}`
+  );
+
+  if (contador) {
+    contador.textContent =
+      `${produto.fotoAtual + 1}/${produto.imagens.length}`;
+  }
 }
 
-// Permite arrastar as fotos para os lados
-document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
+// Arrastar fotos para os lados e abrir zoom
+document.querySelectorAll(".carrossel img").forEach((imagem) => {
+  const index = Number(
+    imagem.id.replace("foto-produto-", "")
+  );
+
   let inicioX = 0;
   let arrastou = false;
 
@@ -240,7 +293,7 @@ document.querySelectorAll(".carrossel img").forEach((imagem, index) => {
   });
 });
 
-// Abre a foto ampliada
+// Abre foto ampliada
 function abrirZoom(caminhoImagem) {
   const zoom = document.getElementById("zoom");
   const imagemZoom = document.getElementById("imagemZoom");
@@ -249,12 +302,12 @@ function abrirZoom(caminhoImagem) {
   zoom.classList.add("ativo");
 }
 
-// Fecha o zoom
+// Fecha zoom
 function fecharZoom() {
   document.getElementById("zoom").classList.remove("ativo");
 }
 
-// Fecha pelo teclado usando ESC
+// Fecha zoom com ESC
 document.addEventListener("keydown", (evento) => {
   if (evento.key === "Escape") {
     fecharZoom();
@@ -266,12 +319,12 @@ function comprar(index) {
   const telefone = "5541992087479";
   const produto = produtos[index];
 
-  const mensagem = produto.nome
-    ? `Olá! Tenho interesse no produto ${produto.nome}. Gostaria de mais informações.`
-    : "Olá! Tenho interesse em uma peça do catálogo. Gostaria de mais informações.";
+  const mensagem =
+    `Olá! Tenho interesse no produto ${produto.nome}. Gostaria de mais informações.`;
 
   window.open(
     `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`,
     "_blank"
   );
 }
+
