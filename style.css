@@ -162,19 +162,63 @@ body {
 }
 
 
+/* CATEGORIAS: COLARES E BOLSAS */
+
+.secao-categoria {
+  width: 100%;
+  margin-bottom: 65px;
+}
+
+.titulo-categoria {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+
+  width: 100%;
+  text-align: center;
+
+  font-size: 30px;
+  font-weight: normal;
+  letter-spacing: 7px;
+  text-transform: uppercase;
+
+  color: #624a34;
+
+  margin: 45px 0 35px;
+}
+
+.titulo-categoria::before,
+.titulo-categoria::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #a98757;
+}
+
+
 /* GRADE DOS PRODUTOS */
 
-.produtos {
+.grade-produtos {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 35px 25px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 22px;
+  width: 100%;
+  align-items: stretch;
 }
+
+
+/* CARTÕES DOS PRODUTOS */
 
 .produto {
   background-color: #fffdf9;
   border: 1px solid #e9dfd1;
-  padding: 15px;
+  border-radius: 12px;
+  padding: 12px;
   text-align: center;
+  min-width: 0;
+  overflow: hidden;
+
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
@@ -185,14 +229,21 @@ body {
 
 .produto h3 {
   color: #624a34;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: normal;
-  margin: 15px 0 8px;
+  margin: 14px 0 8px;
 }
 
 .produto p {
   color: #8a7968;
   font-size: 14px;
+}
+
+.produto strong {
+  display: block;
+  color: #49382c;
+  font-size: 19px;
+  margin: 8px 0;
 }
 
 
@@ -203,16 +254,18 @@ body {
   width: 100%;
   overflow: hidden;
   background-color: #f4eee5;
+  border-radius: 8px;
 }
 
 .carrossel img {
   width: 100%;
-  height: 300px;
+  height: 250px;
   object-fit: cover;
   display: block;
   cursor: zoom-in;
   user-select: none;
   -webkit-user-drag: none;
+  touch-action: pan-y;
 }
 
 
@@ -224,7 +277,7 @@ body {
 }
 
 
-/* AJUSTE EXCLUSIVO DA PRIMEIRA FOTO DOS COLARES */
+/* PRIMEIRA FOTO DOS COLARES */
 
 .produto-colar .carrossel img.primeira-foto-colar {
   width: 100%;
@@ -241,17 +294,23 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 36px;
-  height: 36px;
+
+  width: 34px;
+  height: 34px;
+
   border: none;
   border-radius: 50%;
+
   background-color: rgba(255, 255, 255, 0.85);
   color: #725638;
-  font-size: 23px;
+
+  font-size: 21px;
   cursor: pointer;
+
   display: flex;
   justify-content: center;
   align-items: center;
+
   z-index: 2;
   transition: 0.3s;
 }
@@ -262,14 +321,12 @@ body {
   color: white;
 }
 
-.carrossel button:first-of-type,
-.seta.anterior {
-  left: 10px;
+.carrossel .seta-esquerda {
+  left: 8px;
 }
 
-.carrossel button:last-of-type,
-.seta.proxima {
-  right: 10px;
+.carrossel .seta-direita {
+  right: 8px;
 }
 
 
@@ -279,8 +336,10 @@ body {
   position: absolute;
   bottom: 10px;
   right: 10px;
+
   background-color: rgba(65, 48, 32, 0.75);
   color: white;
+
   padding: 5px 10px;
   border-radius: 20px;
   font-size: 12px;
@@ -294,18 +353,28 @@ body {
   cursor: pointer;
 }
 
+.botao,
 .botao-comprar {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 11px 20px;
+  display: block;
+  width: 90%;
+  margin: 12px auto 3px;
+
+  padding: 11px 12px;
+
   background-color: #967348;
   color: white;
+
   border: none;
+  border-radius: 25px;
+
   text-decoration: none;
+  font-family: Georgia, serif;
   font-size: 14px;
+
   transition: 0.3s;
 }
 
+.botao:hover,
 .botao-comprar:hover {
   background-color: #745536;
 }
@@ -321,6 +390,7 @@ body {
 
 .contato-conteudo {
   max-width: 650px;
+  margin: auto;
 }
 
 .contato-conteudo span {
@@ -346,9 +416,12 @@ body {
 .botao-contato {
   display: inline-block;
   padding: 14px 25px;
+
   background-color: #967348;
   color: white;
+
   text-decoration: none;
+  border-radius: 25px;
   transition: 0.3s;
 }
 
@@ -390,10 +463,14 @@ body {
   display: none;
   position: fixed;
   inset: 0;
+
   background-color: rgba(25, 19, 14, 0.92);
+
   z-index: 9999;
+
   justify-content: center;
   align-items: center;
+
   padding: 50px 20px;
 }
 
@@ -412,8 +489,10 @@ body {
   position: absolute;
   top: 20px;
   right: 30px;
+
   background: none;
   border: none;
+
   color: white;
   font-size: 45px;
   cursor: pointer;
@@ -429,12 +508,17 @@ body {
 
 @media (max-width: 900px) {
 
-  .produtos {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .grade-produtos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 15px;
   }
 
   .banner h1 {
     font-size: 29px;
+  }
+
+  .carrossel img {
+    height: 230px;
   }
 
 }
@@ -485,32 +569,90 @@ body {
   }
 
   .secao-produtos {
-    padding: 55px 0;
+    padding: 45px 0;
   }
 
   .titulo-secao h2 {
     font-size: 29px;
   }
 
-  .produtos {
-    grid-template-columns: 1fr;
-    gap: 25px;
+  /* DUAS COLUNAS NO CELULAR */
+
+  .grade-produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 10px;
+  }
+
+  .produto {
+    padding: 8px;
+  }
+
+  .produto h3 {
+    font-size: 14px;
+    margin: 10px 0 6px;
+  }
+
+  .produto strong {
+    font-size: 16px;
   }
 
   .carrossel img {
-    height: 330px;
+    height: 190px;
   }
+
+  /* FOTOS DOS COLARES NO CELULAR */
 
   .produto-colar .carrossel img {
-    height: 250px;
+    height: 170px;
   }
 
-  /* PRIMEIRA FOTO DOS COLARES NO CELULAR */
-
   .produto-colar .carrossel img.primeira-foto-colar {
-    height: 250px;
+    height: 190px;
     object-fit: contain;
     object-position: center;
+  }
+
+  /* TÍTULOS DAS CATEGORIAS */
+
+  .secao-categoria {
+    margin-bottom: 40px;
+  }
+
+  .titulo-categoria {
+    font-size: 23px;
+    letter-spacing: 4px;
+    gap: 12px;
+    margin: 30px 0 22px;
+  }
+
+  /* SETAS */
+
+  .carrossel button,
+  .seta {
+    width: 28px;
+    height: 28px;
+    font-size: 17px;
+  }
+
+  .carrossel .seta-esquerda {
+    left: 5px;
+  }
+
+  .carrossel .seta-direita {
+    right: 5px;
+  }
+
+  /* BOTÕES */
+
+  .botao {
+    width: 100%;
+    padding: 9px 4px;
+    font-size: 12px;
+  }
+
+  .contador {
+    font-size: 10px;
+    padding: 4px 7px;
   }
 
   .contato {
@@ -532,3 +674,4 @@ body {
   }
 
 }
+
