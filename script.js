@@ -55,6 +55,15 @@ const produtos = [
     ]
   },
   {
+      {
+    nome: "Bolsa Clutch",
+    preco: "R$ 75,00",
+    categoria: "Bolsa artesanal",
+    imagens: [
+      "frente bolsa cluch chao.jpg",
+      "atras bolsa cluch chao.jpg"
+    ]
+  },
     nome: "Colar Oceano",
     preco: "R$ 60,00",
     categoria: "Colar artesanal",
