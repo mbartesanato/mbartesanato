@@ -64,6 +64,15 @@ const produtos = [
       "atras bolsa clutch chao 2.jpg"
     ]
   },
+    {
+    nome: "Bolsa Sol",
+    preco: "R$ 100,00",
+    categoria: "Bolsa artesanal",
+    imagens: [
+      "frente bolsa sol chao.jpg",
+      "atras bolsa sol chao.jpg"
+    ]
+  },
 
   // COLARES
   {
