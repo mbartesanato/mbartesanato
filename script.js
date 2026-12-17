@@ -74,8 +74,8 @@ const produtos = [
     ]
   },
 {
-    nome: "Nome da Bolsa",
-    preco: "R$ 00,00",
+    nome: "Bolsa Le",
+    preco: "R$ 100,00",
     categoria: "Bolsa artesanal",
     imagens: [
         "frente bolsa le chao.jpg",
@@ -84,7 +84,7 @@ const produtos = [
 },
   {
     nome: "Bolsinha Granada",
-    preco: "R$ 00,00",
+    preco: "R$ 25,00",
     categoria: "Bolsa artesanal",
     imagens: [
         "frente bolsa bomba chao.jpg",
