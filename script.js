@@ -73,7 +73,25 @@ const produtos = [
       "atras bolsa sol chao.jpg"
     ]
   },
-
+{
+    nome: "Nome da Bolsa",
+    preco: "R$ 00,00",
+    categoria: "Bolsa artesanal",
+    imagens: [
+        "frente bolsa le chao.jpg",
+        "atras bolsa le chao.jpg"
+    ]
+},
+  {
+    nome: "Bolsinha Granada",
+    preco: "R$ 00,00",
+    categoria: "Bolsa artesanal",
+    imagens: [
+        "frente bolsa bomba chao.jpg",
+        "areo bolsa bomba.jpg"
+    ]
+},
+  
   // COLARES
   {
     nome: "Colar Oceano",
