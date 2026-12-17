@@ -78,8 +78,8 @@ const produtos = [
     preco: "R$ 100,00",
     categoria: "Bolsa artesanal",
     imagens: [
-        "frente bolsa le chao.jpg",
-        "atras bolsa le chao.jpg"
+        "frente bolsa le chao 2.jpg",
+        "atras bolsa le chao 2.jpg"
     ]
 },
   {
@@ -87,7 +87,7 @@ const produtos = [
     preco: "R$ 25,00",
     categoria: "Bolsa artesanal",
     imagens: [
-        "frente bolsa bomba chao.jpg",
+        "frente bolsa bomba chao 2.jpg",
         "areo bolsa bomba.jpg"
     ]
 },
