@@ -91,6 +91,15 @@ const produtos = [
         "areo bolsa bomba.jpg"
     ]
 },
+  {
+    nome: "Bolsa Titanita",
+    preco: "R$ 85,00",
+    categoria: "Bolsa artesanal",
+    imagens: [
+        "frente bolsa titanita chao.jpg",
+        "atras bolsa titanita chao.jpg"
+    ]
+},
   
   // COLARES
   {
